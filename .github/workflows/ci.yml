@@ -11,7 +11,7 @@ on:
 jobs:
   spm-and-parity:
     name: SPM and parity
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - name: Check out repository
@@ -52,7 +52,7 @@ jobs:
 
   maintenance-scripts:
     name: Maintenance scripts
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - name: Check out repository
@@ -71,7 +71,7 @@ jobs:
 
   cocoapods-lint:
     name: CocoaPods lint
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - name: Check out repository
@@ -117,7 +117,7 @@ jobs:
 
   platform-builds:
     name: Build for ${{ matrix.platform }}
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     strategy:
       fail-fast: false
@@ -166,7 +166,7 @@ jobs:
 
   thread-sanitizer:
     name: Thread sanitizer
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - name: Check out repository
@@ -181,7 +181,7 @@ jobs:
 
   code-coverage:
     name: Code coverage
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - name: Check out repository
@@ -214,7 +214,7 @@ jobs:
 
   xcode-schemes:
     name: Xcode schemes
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - name: Check out repository
